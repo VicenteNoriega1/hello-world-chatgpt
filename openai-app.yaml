@@ -1,0 +1,5 @@
+name: hello-world-chatgpt
+version: 0.0.1
+description: Minimal Hello World ChatGPT App using the Apps SDK with simple name input
+entry: ./src/index.ts
+permissions: []

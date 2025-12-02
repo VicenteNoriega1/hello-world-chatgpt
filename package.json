@@ -1,0 +1,12 @@
+{  
+  "name": "hello-world-chatgpt",  
+  "version": "0.0.1",  
+  "private": true,  
+  "type": "module",  
+  "scripts": {  
+    "dev": "openai apps dev",  
+    "deploy": "openai apps deploy"  
+  },  
+  "dependencies": {},  
+  "devDependencies": {}  
+}  
